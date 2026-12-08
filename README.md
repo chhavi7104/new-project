@@ -19,9 +19,6 @@ Transform 2D floor plans into interactive 3D house models with ease. This projec
 
 ---
 
-
-
-
 ## 🛠️ Tech Stack
 
 ### Frontend
